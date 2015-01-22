@@ -12,7 +12,7 @@ Ideas to be implemented -
 4.) Better Signs - Documentation Is Great  
 5.) Wands - May Turn Into It's Own Mod  
 6.) Decorational Blocks - Pretty Stuff Is Pretty  
-7.) Random Crafting Recipes - Recipes For Other Mods  
+7.) Random Crafting Recipes - Recipes For Other Mod Items  
 
 Ideas That Might Be Implemented -  
 1.) Random Generators
