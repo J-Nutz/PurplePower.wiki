@@ -4,6 +4,7 @@ Purple Power is a mod specifically for myself.
 It adds in features that I've wanted for a while.  
 Currently Being Actively Developed For Minecraft 1.7.10.  
 Will Add Pages For Recipes And Such When That Time Comes  
+Download Link Will Come Later  
 
 Ideas to be implemented -  
 1.) "Better" Solar Panels - More realistic  
