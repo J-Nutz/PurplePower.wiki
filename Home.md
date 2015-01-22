@@ -1,8 +1,8 @@
 Welcome to the Purple Power wiki!
 
-Purple Power is a mod specifically for myself.
-It adds in features that I've wanted for a while.
-Currently Being Actively Developed For Minecraft 1.7.10.
+Purple Power is a mod specifically for myself.  
+It adds in features that I've wanted for a while.  
+Currently Being Actively Developed For Minecraft 1.7.10.  
 
 Ideas to be implemented -  
 1.) "Better" Solar Panels - More realistic  
@@ -13,9 +13,9 @@ Ideas to be implemented -
 6.) Decorational Blocks - Pretty Stuff Is Pretty  
 7.) Random Crafting Recipes - Recipes For Other Mods  
 
-Ideas That Might Be Implemented - 
+Ideas That Might Be Implemented -  
 1.) Random Generators
 
-Feel Free To Suggest Anything!
+Feel Free To Suggest Anything!  
 
 -JNutz
