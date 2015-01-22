@@ -4,14 +4,14 @@ Purple Power is a mod specifically for myself.
 It adds in features that I've wanted for a while.
 Currently Being Actively Developed For Minecraft 1.7.10.
 
-Ideas to be implemented - `<b>`
-1.) "Better" Solar Panels - More realistic
-2.) Purple Ore - Because Purple
-3.) Purple Tools - Once Again, Purple
-4.) Better Signs - Documentation Is Great
-5.) Wands - May Turn Into It's Own Mod
-6.) Decorational Blocks - Pretty Stuff Is Pretty
-7.) Random Crafting Recipes - Recipes For Other Mods
+Ideas to be implemented -  
+1.) "Better" Solar Panels - More realistic  
+2.) Purple Ore - Because Purple  
+3.) Purple Tools - Once Again, Purple  
+4.) Better Signs - Documentation Is Great  
+5.) Wands - May Turn Into It's Own Mod  
+6.) Decorational Blocks - Pretty Stuff Is Pretty  
+7.) Random Crafting Recipes - Recipes For Other Mods  
 
 Ideas That Might Be Implemented - 
 1.) Random Generators
