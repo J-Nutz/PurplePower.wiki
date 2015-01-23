@@ -16,8 +16,8 @@ Ideas to be implemented -
 7.) Random Crafting Recipes - Recipes For Other Mod Items  
 
 Ideas That Might Be Implemented -  
-1.) Random Generators
-2.) Random Blocks Of Ores
+1.) Random Generators  
+2.) Random Blocks Of Ores  
 
 Feel Free To Suggest Anything!  
 
