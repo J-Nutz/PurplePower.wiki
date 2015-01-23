@@ -6,6 +6,13 @@ Currently Being Actively Developed For Minecraft 1.7.10.
 Will Add Pages For Recipes And Such When That Time Comes  
 Download Link Will Come Later  
 
+Implemented Features -
+1.) Vanilla Ore Blocks Spawn Randomly Underground (Nerf?)
+   a.)Coal - Max Of 20 Per Chunk
+   b.)Iron - Max Of 16 Per Chunk
+   c.)Gold - Max Of 12 Per Chunk
+   d.)Diamond - Max Of 8 Per Chunk
+
 Ideas to be implemented -  
 1.) "Better" Solar Panels - More realistic  
 2.) Purple Ore - Because Purple  
