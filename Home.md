@@ -14,7 +14,8 @@ Implemented Features -
     d.)Diamond - Max Of 8 Per Chunk  
 
 2.) Wands  
-    a.) Night Wand - Sets Time To Night (13000)   
+    a.) Night Wand - Sets Time To Night (14000)   
+    b.) Day Wand - Sets Time To Day (1000)  
 
 Ideas to be implemented -  
 1.) "Better" Solar Panels - More realistic  
