@@ -22,7 +22,7 @@ Ideas to be implemented -
 2.) Purple Ore - Because Purple  
 3.) Purple Tools - Once Again, Purple  
 4.) Better Signs - Documentation Is Great  
-5.) Wands - May Turn Into It's Own Mod  
+5.) Wands - May Turn Into It's Own Mod (In Dev)  
 6.) Decorational Blocks - Pretty Stuff Is Pretty  
 7.) Random Crafting Recipes - Recipes For Other Mod Items  
 
