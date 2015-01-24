@@ -28,7 +28,7 @@ Ideas to be implemented -
 
 Ideas That Might Be Implemented -  
 1.) Random Generators  
-2.) Random Blocks Of Ores  
+2.) Random Blocks Of Ores - (Implemented)  
 
 Feel Free To Suggest Anything!  
 
