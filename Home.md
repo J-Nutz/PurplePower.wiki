@@ -13,7 +13,7 @@ Implemented Features -
     c.)Gold - Max Of 12 Per Chunk  
     d.)Diamond - Max Of 8 Per Chunk  
 
-2.) Wands
+2.) Wands  
     a.) Night Wand - Sets Time To Night (13000)   
 
 Ideas to be implemented -  
