@@ -16,6 +16,8 @@ Implemented Features -
 2.) Wands  
     a.) Night Wand - Sets Time To Night (14000)   
     b.) Day Wand - Sets Time To Day (1000)  
+    C.) Falling Wand - No Fall Damage
+    d.) Flying Wand - Grants Creative Flight (WIP)  
 
 Ideas to be implemented -  
 1.) "Better" Solar Panels - More realistic  
@@ -27,6 +29,7 @@ Ideas to be implemented -
 7.) Random Crafting Recipes - Recipes For Other Mod Items  
 8.) Item/Block That Removes *all* (?) Potion Effects?  
 9.) Some Sort Of Flight?  
+10.) Boots that cut fall damage in half?  
 
 Ideas That Might Be Implemented -  
 1.) Random Generators  
