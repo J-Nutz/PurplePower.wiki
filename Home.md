@@ -26,6 +26,7 @@ Ideas to be implemented -
 6.) Decorational Blocks - Pretty Stuff Is Pretty  
 7.) Random Crafting Recipes - Recipes For Other Mod Items  
 8.) Item/Block That Removes *all* (?) Potion Effects?  
+9.) Some Sort Of Flight?  
 
 Ideas That Might Be Implemented -  
 1.) Random Generators  
