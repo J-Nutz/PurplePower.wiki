@@ -18,6 +18,7 @@ Download Link Will Come Later
     b.) Day Wand - Sets Time To Day (1000)  
     C.) Falling Wand - No Fall Damage  
     d.) Flying Wand - Grants Creative Flight  
+    e.) Rain Dance Wand - Toggles Downfall  
 
 ## Ideas to be implemented -  
 1.) "Better" Solar Panels - More realistic  
