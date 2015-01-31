@@ -31,7 +31,7 @@ Download Link Will Come Later
 9.) Some Sort Of Flight?  
 10.) Boots that cut fall damage in half?  
 
-Ideas That Might Be Implemented -  
+## Ideas That Might Be Implemented -  
 1.) Random Generators  
 2.) Random Blocks Of Ores - (Implemented)  
 
