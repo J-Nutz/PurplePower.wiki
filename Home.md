@@ -16,7 +16,7 @@ Download Link Will Come Later
 2.) Wands  
     a.) Night Wand - Sets Time To Night (14000)   
     b.) Day Wand - Sets Time To Day (1000)  
-    C.) Falling Wand - No Fall Damage
+    C.) Falling Wand - No Fall Damage  
     d.) Flying Wand - Grants Creative Flight  
 
 ## Ideas to be implemented -  
