@@ -17,7 +17,7 @@ Download Link Will Come Later
     a.) Night Wand - Sets Time To Night (14000)   
     b.) Day Wand - Sets Time To Day (1000)  
     C.) Falling Wand - No Fall Damage
-    d.) Flying Wand - Grants Creative Flight (WIP)  
+    d.) Flying Wand - Grants Creative Flight  
 
 ## Ideas to be implemented -  
 1.) "Better" Solar Panels - More realistic  
@@ -33,7 +33,7 @@ Download Link Will Come Later
 
 ## Ideas That Might Be Implemented -  
 1.) Random Generators  
-2.) Random Blocks Of Ores - (Implemented)  
+2.) Random Blocks Of Ores Spawning - (Implemented)  
 
 Feel Free To Suggest Anything!  
 
