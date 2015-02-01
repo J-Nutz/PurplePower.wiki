@@ -30,8 +30,8 @@ Download Link Will Come Later
 5.) Wands - May Turn Into It's Own Mod (In Dev)  
 6.) Decorational Blocks - Pretty Stuff Is Pretty  
 7.) Random Crafting Recipes - Recipes For Other Mod Items  
-8.) Item/Block That Removes *all* (?) Potion Effects?  
-9.) Some Sort Of Flight?  
+8.) Item/Block That Removes *all* Potion Effects? (Done)    
+9.) Some Sort Of Flight? (Done)  
 10.) Boots that cut fall damage in half?  
 
 ## Ideas That Might Be Implemented -  
