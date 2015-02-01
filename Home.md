@@ -19,6 +19,8 @@ Download Link Will Come Later
     C.) Falling Wand - No Fall Damage  
     d.) Flying Wand - Grants Creative Flight  
     e.) Rain Dance Wand - Toggles Downfall  
+    f.) Water Wand - Picks Up And Puts Down Water Sources  
+    d.) Effect Clearer Wand - Clears *All* Potion Effects  
 
 ## Ideas to be implemented -  
 1.) "Better" Solar Panels - More realistic  
