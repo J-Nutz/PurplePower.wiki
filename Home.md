@@ -40,6 +40,6 @@ Download Link Will Come Later
 
 Feel Free To Suggest Anything!  
 
-JNutz
+J-Nutz
 
-(Fudge Textures)
+(Anyone Wanting To Help Create Textures, Feel Free!)
