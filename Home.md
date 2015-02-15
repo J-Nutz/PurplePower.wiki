@@ -33,6 +33,7 @@ Download Link Will Come Later
 8.) Item/Block That Removes *all* Potion Effects? (Done - Wand)    
 9.) Some Sort Of Flight? (Done - Wand)  
 10.) Boots that cut fall damage in half?  
+11.) Pipe Blocks - Decorational - (Like In Basements)
 
 ## Ideas That Might Be Implemented -  
 1.) Random Generators  
